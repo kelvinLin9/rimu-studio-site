@@ -1,4 +1,4 @@
-# 日沐工作室網站
+# 日沐工作室（RIMU Studio）網站
 
 這個資料夾是可直接發布到 GitHub Pages 的純靜態網站，不使用 Cookie、分析工具、外部字型、第三方 JavaScript 或建置程序。
 
@@ -31,7 +31,8 @@ https://<GITHUB-USERNAME>.github.io/rimu-studio-site/privacy/purr-and-pick/
 
 ## 發布前驗證
 
-- 公開開發者名稱：日沐工作室
+- 中文工作室名稱：日沐工作室
+- 英文工作室名稱：RIMU Studio
 - 公開聯絡 Email：`hi.rimu.sunbathe@gmail.com`
 - 隱私權政策生效日期：2026-08-11
 - 網址能在未登入 GitHub 的無痕視窗開啟
