@@ -34,7 +34,7 @@ https://<GITHUB-USERNAME>.github.io/rimu-studio-site/privacy/purr-and-pick/
 - 中文工作室名稱：日沐工作室
 - 英文工作室名稱：RIMU Studio
 - 公開聯絡 Email：`hi.rimu.sunbathe@gmail.com`
-- 隱私權政策生效日期：2026-08-11
+- 隱私權政策生效日期：2026-11-18（AdMob／UMP、購買驗證、Email 刪除流程；release 不含 Play 遊戲服務）
 - 網址能在未登入 GitHub 的無痕視窗開啟
 - 網址使用 HTTPS，頁面不是 PDF，內容不可要求登入或編輯權限
 - 每次加入廣告、分析、帳號、雲端存檔、內購、連線服務或第三方 SDK 時，先更新政策與 Google Play Data Safety
