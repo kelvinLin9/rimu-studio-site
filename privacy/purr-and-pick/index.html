@@ -25,7 +25,7 @@
     <header class="policy-hero">
       <p class="eyebrow">PURR &amp; PICK</p>
       <h1>隱私權政策</h1>
-      <p>生效日期：2026 年 11 月 18 日</p>
+      <p>生效日期：2026 年 11 月 29 日</p>
     </header>
 
     <article class="policy-card" id="zh-hant">
@@ -37,12 +37,12 @@
         <li>不需要註冊帳號。目前沒有帳號、登入或雲端存檔功能。</li>
         <li>遊戲進度與設定只存在你的裝置上。</li>
         <li>可自由選擇觀看的獎勵廣告由 Google AdMob 提供，AdMob 會依下方說明收集裝置識別碼與使用資料。</li>
-        <li>購買由 Google Play 處理。我們的伺服器為了驗證購買，只保存經過雜湊的識別資料。</li>
+        <li>本版本不提供應用程式內購買，也不會為此把購買資料送到我們的伺服器。</li>
         <li>我們不出售個人資料，也沒有使用分析或當機回報 SDK。</li>
       </ul>
 
       <h3>1. 儲存在裝置上的資料</h3>
-      <p>遊戲進度、設定，以及一組隨機產生的安裝代碼會儲存在你的裝置上。安裝代碼是隨機產生的，不是從裝置硬體或你的 Google 帳戶推導而來；重新安裝或清除 App 資料後就會換成新的。除了第 3 節的購買驗證外，這些資料不會上傳。</p>
+      <p>遊戲進度、設定，以及一組隨機產生的安裝代碼會儲存在你的裝置上。安裝代碼是隨機產生的，不是從裝置硬體或你的 Google 帳戶推導而來；重新安裝或清除 App 資料後就會換成新的。除了第 2 節廣告相關的 SDK 行為外，這些資料不會上傳到我們的伺服器。</p>
       <p>本 App 不使用 Android 備份。移除 App 或清除 App 資料，可能會永久刪除本機的遊戲進度與設定。</p>
 
       <h3>2. 廣告（Google AdMob 與同意聲明）</h3>
@@ -57,16 +57,9 @@
       <p>在歐洲經濟區、英國、瑞士，以及 Google 規定需要徵得同意的其他地區，本 App 會顯示 Google 的同意訊息；你可以隨時在「設定 → 廣告隱私選項」變更選擇。你也可以在 Android 系統設定中重設或刪除廣告 ID。</p>
       <p>Google 如何使用這些資料，請參閱 <a href="https://policies.google.com/technologies/partner-sites?hl=zh-TW">Google 如何使用合作夥伴網站或應用程式的資訊</a>及 <a href="https://policies.google.com/privacy?hl=zh-TW">Google 隱私權政策</a>。</p>
 
-      <h3>3. 購買與購買驗證</h3>
-      <p>付款由 Google Play 依 Google 隱私權政策處理，我們不會取得你的信用卡或其他付款資料。</p>
-      <p>為了確認購買並發放商品，本 App 會透過 HTTPS 把購買憑證（purchase token）、商品 ID 和安裝代碼傳到我們的伺服器，由伺服器向 Google Play 查驗。伺服器保存：</p>
-      <ul>
-        <li>購買憑證、訂單編號和安裝代碼的 SHA-256 雜湊值（不保存明文）；</li>
-        <li>商品 ID、購買時間、購買狀態，以及是否為測試購買；</li>
-        <li>Google Play 回報的帳單國家／地區；</li>
-        <li>驗證的時間與次數。</li>
-      </ul>
-      <p>這些記錄只用於驗證購買、發放商品，以及防止重複使用購買等詐欺或濫用，保存 24 個月（730 天）後自動刪除。購買時，本 App 也會把安裝代碼的雜湊值當作匿名帳戶識別碼提供給 Google Play，協助 Google 偵測詐欺。</p>
+      <h3>3. 應用程式內購買</h3>
+      <p>本版本不提供應用程式內購買，也不使用 Google Play 結帳（Play Billing）。本 App 不會為了驗證購買，向我們的伺服器傳送購買憑證（purchase token）、商品 ID 或安裝代碼，我們的伺服器也不會為此保存購買記錄。</p>
+      <p>若日後重新開放應用程式內購買，我們會先更新本政策與 Google Play「資料安全性」表單，並在更新後的版本生效後，才開始收集相關資料。</p>
 
       <h3>4. 伺服器記錄與安全</h3>
       <p>我們的伺服器在 Google Cloud（Cloud Run 與 Firestore）上運作。Google Cloud 平台的請求記錄會包含 IP 位址和基本請求資訊（時間、路徑、狀態碼），保留約 30 天，用於維運與安全。</p>
@@ -84,7 +77,6 @@
       <ul>
         <li><strong>廣告同意：</strong>在「設定 → 廣告隱私選項」變更。</li>
         <li><strong>廣告 ID：</strong>在 Android 系統設定重設或刪除。</li>
-        <li><strong>購買記錄：</strong>寫信到 <a href="mailto:hi.rimu.sunbathe@gmail.com">hi.rimu.sunbathe@gmail.com</a>，附上 Google Play 訂單編號（「GPA.」開頭，可以在 Google Play 的收據郵件，或 Play 商店的「付款和訂閱 → 預算和記錄」找到）。我們會用訂單編號的雜湊值找到對應記錄，在 30 天內刪除並回信確認。我們不會要求其他個人資料，你的電子郵件地址只用來處理這次要求。刪除記錄不會退款，也不會收回已發放的商品。</li>
         <li><strong>本機資料：</strong>移除 App 或清除 App 資料。</li>
         <li><strong>Google 透過 AdMob 收集的資料：</strong>請使用 Google 提供的控制項（見 Google 隱私權政策）。</li>
       </ul>
@@ -94,7 +86,6 @@
 
       <h3>8. 保存期間一覽</h3>
       <ul>
-        <li>購買驗證記錄：24 個月（730 天）</li>
         <li>Google Cloud 請求記錄（含 IP）：約 30 天</li>
         <li>限流用的 IP 雜湊值：約 1 天</li>
         <li>裝置上的遊戲資料：直到移除 App 或清除資料</li>
@@ -102,7 +93,7 @@
       </ul>
 
       <h3>9. 政策變更</h3>
-      <p>在加入帳號、雲端存檔、Google Play 遊戲服務登入、分析工具，或其他會改變資料處理方式的功能之前，我們會先更新本政策與生效日期。</p>
+      <p>在加入應用程式內購買、帳號、雲端存檔、Google Play 遊戲服務登入、分析工具，或其他會改變資料處理方式的功能之前，我們會先更新本政策與生效日期。</p>
 
       <h3>10. 聯絡方式</h3>
       <p>如有隱私相關問題，請來信 <a href="mailto:hi.rimu.sunbathe@gmail.com">hi.rimu.sunbathe@gmail.com</a>。</p>
@@ -110,7 +101,7 @@
 
     <article class="policy-card" id="english" lang="en">
       <h2>English</h2>
-      <p>Effective date: November 18, 2026</p>
+      <p>Effective date: November 29, 2026</p>
       <p>This Privacy Policy explains how <strong>Purr &amp; Pick</strong> (“the app”), provided by <strong>RIMU Studio（日沐工作室）</strong>, handles information. It applies to the Android app distributed through Google Play.</p>
 
       <h3>Summary</h3>
@@ -118,12 +109,12 @@
         <li>No account is required. The app currently has no accounts, sign-in, or cloud saves.</li>
         <li>Game progress and settings stay on your device.</li>
         <li>Optional rewarded ads are provided by Google AdMob, which collects device identifiers and usage data as described below.</li>
-        <li>Purchases are processed by Google Play. To verify purchases, our server keeps only hashed identifiers.</li>
+        <li>This version does not offer in-app purchases and does not send purchase data to our server for verification.</li>
         <li>We do not sell personal data, and the app contains no analytics or crash-reporting SDK.</li>
       </ul>
 
       <h3>1. Data stored on your device</h3>
-      <p>Game progress, settings, and a randomly generated install code are stored on your device. The install code is random; it is not derived from your device hardware or your Google account, and it changes when you reinstall the app or clear its data. Apart from purchase verification (section 3), this data is not uploaded.</p>
+      <p>Game progress, settings, and a randomly generated install code are stored on your device. The install code is random; it is not derived from your device hardware or your Google account, and it changes when you reinstall the app or clear its data. Apart from the advertising SDK behaviour in section 2, this data is not uploaded to our server.</p>
       <p>The app does not use Android backup. Removing the app or clearing its app data may permanently remove locally stored game progress and settings.</p>
 
       <h3>2. Advertising (Google AdMob and consent)</h3>
@@ -138,16 +129,9 @@
       <p>In the European Economic Area, the UK, Switzerland, and other regions where Google requires it, the app shows Google’s consent message. You can change your choice at any time under Settings → Ad privacy options. You can also reset or delete your advertising ID in your Android system settings.</p>
       <p>To learn how Google uses this data, see <a href="https://policies.google.com/technologies/partner-sites">How Google uses information from sites or apps that use our services</a> and the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
 
-      <h3>3. Purchases and purchase verification</h3>
-      <p>Payments are processed by Google Play under Google’s privacy policy. We never receive your card or other payment details.</p>
-      <p>To confirm a purchase and deliver the item, the app sends the purchase token, the product ID, and the install code to our server over HTTPS, and the server checks the purchase with Google Play. The server keeps:</p>
-      <ul>
-        <li>SHA-256 hashes of the purchase token, the order ID, and the install code (never the plain values);</li>
-        <li>the product ID, purchase time, purchase state, and whether it was a test purchase;</li>
-        <li>the billing country or region reported by Google Play;</li>
-        <li>when and how many times the purchase was verified.</li>
-      </ul>
-      <p>These records are used only to verify purchases, deliver items, and prevent fraud or abuse such as reusing a purchase. They are kept for 24 months (730 days) and then deleted automatically. When you buy something, the app also gives Google Play a hash of the install code as an obfuscated account identifier, which helps Google detect fraud.</p>
+      <h3>3. In-app purchases</h3>
+      <p>This version does not offer in-app purchases and does not use Google Play Billing. The app does not send a purchase token, product ID, or install code to our server for purchase verification, and our server does not keep purchase records for that purpose.</p>
+      <p>If we later turn in-app purchases back on, we will update this policy and the Google Play Data safety form first, and we will only start collecting that data after the updated version takes effect.</p>
 
       <h3>4. Server logs and security</h3>
       <p>Our server runs on Google Cloud (Cloud Run and Firestore). Google Cloud’s platform request logs include the IP address and basic request details (time, path, status code) and are kept for about 30 days for operations and security.</p>
@@ -165,7 +149,6 @@
       <ul>
         <li><strong>Ad consent:</strong> change it under Settings → Ad privacy options.</li>
         <li><strong>Advertising ID:</strong> reset or delete it in your Android system settings.</li>
-        <li><strong>Purchase records:</strong> email <a href="mailto:hi.rimu.sunbathe@gmail.com">hi.rimu.sunbathe@gmail.com</a> with your Google Play order number (it starts with “GPA.” and appears in your Google Play receipt email and under Payments &amp; subscriptions → Budget &amp; history in the Play Store). We find the matching records by hashing the order number, delete them within 30 days, and confirm by email. We will not ask for any other personal information, and we use your email address only to handle the request. Deleting a record does not refund or remove an item you already received.</li>
         <li><strong>Data on your device:</strong> remove the app or clear its app data.</li>
         <li><strong>Data Google collects through AdMob:</strong> use the controls Google provides (see the Google Privacy Policy).</li>
       </ul>
@@ -175,7 +158,6 @@
 
       <h3>8. Retention at a glance</h3>
       <ul>
-        <li>Purchase verification records: 24 months (730 days)</li>
         <li>Google Cloud request logs (including IP address): about 30 days</li>
         <li>Rate-limiting IP hash: about 1 day</li>
         <li>Game data on your device: until you remove the app or clear its data</li>
@@ -183,7 +165,7 @@
       </ul>
 
       <h3>9. Changes</h3>
-      <p>We will update this policy and its effective date before adding accounts, cloud saves, Google Play Games sign-in, analytics, or any other feature that changes how data is handled.</p>
+      <p>We will update this policy and its effective date before adding in-app purchases, accounts, cloud saves, Google Play Games sign-in, analytics, or any other feature that changes how data is handled.</p>
 
       <h3>10. Contact</h3>
       <p>For privacy questions, contact <a href="mailto:hi.rimu.sunbathe@gmail.com">hi.rimu.sunbathe@gmail.com</a>.</p>
