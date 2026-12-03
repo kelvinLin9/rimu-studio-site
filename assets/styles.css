@@ -230,6 +230,19 @@ h3 {
   padding: 90px 0;
 }
 
+.games-list {
+  display: grid;
+  gap: 24px;
+}
+
+.game-title-en {
+  display: inline-block;
+  margin-left: 0.35em;
+  color: var(--muted);
+  font-size: 0.78em;
+  font-weight: 700;
+}
+
 .game-card {
   display: grid;
   grid-template-columns: 1fr auto;
